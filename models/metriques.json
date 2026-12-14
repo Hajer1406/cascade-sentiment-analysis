@@ -1,0 +1,78 @@
+{
+  "source_dataset": "dataset_sentiment_ecommerce\\textes.csv",
+  "nb_echantillons": 120,
+  "modele_selectionne": "TF-IDF mots+chars + LogReg (C=5)",
+  "validation_croisee": {
+    "TF-IDF mots (1,2) + LogReg (C=5)": {
+      "moyenne": 0.684,
+      "ecart_type": 0.083
+    },
+    "TF-IDF mots (1,2) + LogReg (C=10)": {
+      "moyenne": 0.691,
+      "ecart_type": 0.081
+    },
+    "TF-IDF chars (2,5) + LogReg": {
+      "moyenne": 0.691,
+      "ecart_type": 0.094
+    },
+    "TF-IDF mots+chars + LogReg (C=5)": {
+      "moyenne": 0.735,
+      "ecart_type": 0.071
+    }
+  },
+  "test_classification_report": {
+    "negatif": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 10.0
+    },
+    "neutre": {
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1-score": 0.7777777777777778,
+      "support": 10.0
+    },
+    "positif": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1-score": 0.7272727272727273,
+      "support": 10.0
+    },
+    "accuracy": 0.7666666666666667,
+    "macro avg": {
+      "precision": 0.7805555555555556,
+      "recall": 0.7666666666666666,
+      "f1-score": 0.7683501683501683,
+      "support": 30.0
+    },
+    "weighted avg": {
+      "precision": 0.7805555555555554,
+      "recall": 0.7666666666666667,
+      "f1-score": 0.7683501683501684,
+      "support": 30.0
+    }
+  },
+  "matrice_confusion": [
+    [
+      8,
+      0,
+      2
+    ],
+    [
+      1,
+      7,
+      2
+    ],
+    [
+      1,
+      1,
+      8
+    ]
+  ],
+  "classes": [
+    "negatif",
+    "neutre",
+    "positif"
+  ]
+}

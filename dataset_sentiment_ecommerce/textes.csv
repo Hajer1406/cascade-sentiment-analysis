@@ -1,0 +1,122 @@
+id,texte,sentiment_ref
+T01,"Produit conforme à la description, livraison super rapide en 24h, je recommande vivement !",positif
+T02,Article reçu cassé et le service client ne répond pas depuis une semaine. Très déçu.,negatif
+T03,Le colis est arrivé dans les délais annoncés. L'emballage est standard.,neutre
+T04,"Excellente qualité de fabrication, le rapport qualité-prix est imbattable.",positif
+T05,"La batterie ne tient même pas deux heures, c'est une arnaque complète.",negatif
+T06,"Produit correct pour le prix, fait le travail sans plus.",neutre
+T07,"Très satisfait de mon achat, l'interface est intuitive et fluide.",positif
+T08,"Mauvaise taille envoyée malgré ma confirmation de commande, retour compliqué.",negatif
+T09,Commande livrée ce matin. Couleur conforme à la photo du catalogue.,neutre
+T10,Un service après-vente exemplaire qui a résolu mon souci en quelques minutes !,positif
+T11,Matériau plastique très fragile qui s'est fissuré dès la première utilisation.,negatif
+T12,Fonctionne comme indiqué dans la notice d'utilisation.,neutre
+T13,C'est ma troisième commande sur cette boutique et je suis toujours aussi ravi.,positif
+T14,"Délai de livraison non respecté, deux semaines de retard sans aucune explication.",negatif
+T15,"Rien de particulier à signaler, article conforme aux spécifications techniques.",neutre
+T16,"Design élégant, performances au rendez-vous, cinq étoiles méritées.",positif
+T17,"Impossible d'activer la garantie sur le site, erreur systématique au paiement.",negatif
+T18,Le produit correspond à ce que j'avais commandé la semaine dernière.,neutre
+T19,"Emballage soigné, petit cadeau offert dans le carton, une attention très appréciée !",positif
+T20,"Ne fonctionne pas du tout avec mon ordinateur, incompatibilité non mentionnée.",negatif
+T21,Livraison effectuée en point relais comme prévu lors de la validation.,neutre
+T22,"Franchement bluffé par la rapidité et la qualité du produit, bravo à l'équipe.",positif
+T23,"Remboursement toujours en attente après plus d'un mois, fuyez ce vendeur.",negatif
+T24,"Dimensions exactes, installation réalisée en dix minutes.",neutre
+
+T25,"Super produit, je suis ravi de mon achat, livraison rapide et soignée.",positif
+T26,"Parfait ! Correspond exactement à mes attentes, je recommande à 100%.",positif
+T27,"Très bonne qualité, solide et esthétique. Rien à redire.",positif
+T28,"Livraison express en 48h, article bien protégé et conforme.",positif
+T29,"Excellent rapport qualité-prix, fonctionne à merveille depuis un mois.",positif
+T30,"Vendeur sérieux et réactif, produit au top !",positif
+T31,"Agréablement surpris par la finition, c'est du très bon matériel.",positif
+T32,"Facile à installer et à utiliser, toute la famille adore.",positif
+T33,"Commande reçue avant la date prévue, produit génial.",positif
+T34,"Je ne regrette pas du tout cet achat, c'est parfait.",positif
+T35,"Qualité irréprochable, service client au top, merci !",positif
+T36,"Très satisfait, le produit est encore mieux que sur les photos.",positif
+T37,"Aucun problème, tout fonctionne parfaitement bien.",positif
+T38,"Superbe article, robuste et élégant, je rachèterai sans hésiter.",positif
+T39,"Livraison rapide, emballage impeccable, produit conforme et efficace.",positif
+T40,"C'est un sans-faute, bravo pour la qualité de service.",positif
+T41,"Produit fiable et performant, vaut largement son prix.",positif
+T42,"Très content de cette commande, je recommande vivement cette boutique.",positif
+T43,"Bonne surprise, la batterie tient vraiment longtemps.",positif
+T44,"Matériel de qualité professionnelle, très satisfait.",positif
+T45,"Rien à dire, c'est exactement ce qu'il me fallait, top !",positif
+T46,"Expédition rapide et produit de grande qualité, 5 étoiles.",positif
+T47,"Fonctionne super bien, silencieux et rapide.",positif
+T48,"Très bon achat, solide, pratique et pas cher.",positif
+T49,"Service après-vente très efficace, échange rapide et sans frais.",positif
+T50,"Produit magnifique, finitions soignées, je suis conquis.",positif
+T51,"Commande parfaite du début à la fin, merci beaucoup.",positif
+T52,"Super efficace, a résolu mon problème dès la première utilisation.",positif
+T53,"Très bonne expérience d'achat, site fiable et livraison ponctuelle.",positif
+T54,"Je suis enchanté par ce produit, il dépasse mes espérances.",positif
+T55,"Article de très bonne facture, emballage soigné et livraison rapide.",positif
+T56,"Génial, pratique et robuste, je le conseille à tout le monde.",positif
+T57,"Produit nul, ne fonctionne pas du tout, perte d'argent.",negatif
+T58,"Horrible expérience, colis jamais reçu et aucun remboursement.",negatif
+T59,"Très mauvaise qualité, cassé au bout de deux jours.",negatif
+T60,"À fuir absolument ! Service client inexistant et produit défectueux.",negatif
+T61,"Déçu par cet achat, ne correspond pas du tout à la description.",negatif
+T62,"Catastrophe, l'article est arrivé abîmé et sale.",negatif
+T63,"Ne marche pas, j'ai demandé un retour mais personne ne répond.",negatif
+T64,"Trop cher pour une qualité aussi médiocre, je ne recommande pas.",negatif
+T65,"Livraison très en retard, plus de trois semaines d'attente.",negatif
+T66,"Produit bas de gamme, plastique cheap qui sent mauvais.",negatif
+T67,"Arnaque totale, j'ai reçu un article différent de celui commandé.",negatif
+T68,"Panne dès le premier allumage, vraiment inadmissible.",negatif
+T69,"Impossible de contacter le support, aucune réponse à mes emails.",negatif
+T70,"Qualité déplorable, les coutures ont lâché immédiatement.",negatif
+T71,"Très mécontent, l'emballage était déchiré et il manque des pièces.",negatif
+T72,"Ne tient pas ses promesses, performance très décevante.",negatif
+T73,"Produit dangereux qui chauffe énormément, à éviter.",negatif
+T74,"Remboursement refusé sans raison valable, scandaleux.",negatif
+T75,"Colis perdu par le transporteur et le vendeur s'en fiche.",negatif
+T76,"Mauvaise expérience, je ne commanderai plus jamais sur ce site.",negatif
+T77,"Article inutilisable, notice incompréhensible et pièces manquantes.",negatif
+T78,"Fuyez ce produit, c'est de la camelote qui casse tout de suite.",negatif
+T79,"Déception totale, la couleur n'est pas la bonne et la taille est fausse.",negatif
+T80,"Service client désagréable et incompétent, temps d'attente interminable.",negatif
+T81,"Le produit fait un bruit insupportable et vibre beaucoup trop.",negatif
+T82,"Qualité médiocre, ne vaut pas du tout le prix affiché.",negatif
+T83,"Commande annulée sans prévenir après dix jours d'attente.",negatif
+T84,"Batterie déjà morte à la réception, produit inutilisable.",negatif
+T85,"Très mauvais rapport qualité-prix, je suis vraiment déçu.",negatif
+T86,"Aucune solidité, s'est tordu dès la première utilisation.",negatif
+T87,"Site à éviter, délais mensongers et produits de mauvaise qualité.",negatif
+T88,"Problème technique récurrent, impossible de s'en servir correctement.",negatif
+T89,"Produit reçu ce matin, conforme à la commande.",neutre
+T90,"Livraison effectuée dans les temps prévus, rien de spécial à signaler.",neutre
+T91,"Article standard, fait ce qu'on lui demande sans être exceptionnel.",neutre
+T92,"Colis déposé en boîte aux lettres comme indiqué lors de la commande.",neutre
+T93,"Produit moyen, correct pour un usage occasionnel.",neutre
+T94,"La couleur et les dimensions correspondent à la fiche produit.",neutre
+T95,"Rien à signaler de particulier, fonctionnement normal.",neutre
+T96,"Emballage basique, produit intact à l'ouverture.",neutre
+T97,"C'est un article classique, ni meilleur ni pire qu'un autre.",neutre
+T98,"Livré avec deux jours d'écart par rapport à l'estimation, produit correct.",neutre
+T99,"Fait le job, sans plus. Prix dans la moyenne.",neutre
+T100,"Commande conforme au récapitulatif, facture reçue par email.",neutre
+T101,"Qualité passable, convient pour le prix payé.",neutre
+T102,"Notice présente dans la boîte, montage effectué normalement.",neutre
+T103,"Le produit est arrivé entier, pas encore testé sur la durée.",neutre
+T104,"Rendu visuel conforme aux photos du site.",neutre
+T105,"Service normal, livraison standard en quatre jours ouvrés.",neutre
+T106,"Article basique qui remplit sa fonction principale.",neutre
+T107,"Pas de mauvaise surprise ni de coup de cœur, produit correct.",neutre
+T108,"Colis remis contre signature comme demandé.",neutre
+T109,"Dimensions conformes, poids conforme, utilisation simple.",neutre
+T110,"Produit acceptable, quelques détails améliorables mais ça va.",neutre
+T111,"Réception confirmée, l'article correspond à la référence commandée.",neutre
+T112,"Fonctionnement conforme aux caractéristiques annoncées.",neutre
+T113,"Livraison dans la moyenne, produit conforme à l'attente.",neutre
+T114,"Rien d'extraordinaire, mais répond au besoin de base.",neutre
+T115,"Emballage carton standard, article protégé par du papier bulle.",neutre
+T116,"Produit correct dans l'ensemble, conforme à la description.",neutre
+T117,"Commande traitée et expédiée selon les délais habituels.",neutre
+T118,"Utilisation normale, pas de défaut constaté à ce jour.",neutre
+T119,"Article reçu complet avec tous ses accessoires d'origine.",neutre
+T120,"Rapport qualité-prix honnête, produit sans prétention.",neutre
