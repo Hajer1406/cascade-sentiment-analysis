@@ -56,5 +56,7 @@ pytest -v
 - **Interface HTML/JS statique** servie par FastAPI : aucun framework supplémentaire.
 - **Tests** : unitaires (nettoyage, schémas) et d'intégration (4 endpoints, réponses 200 et 422). L'OCR et la transcription y sont simulés (`monkeypatch`) pour que les tests soient rapides et indépendants de Tesseract et Whisper.
 ## Limites
- 
-Le dataset fourni est très petit (24 avis, 8 par classe) : les performances (voir `models/metriques.json`) sont limitées et les phrases éloignées du vocabulaire du dataset peuvent être mal classées. Pistes d'amélioration : enrichir le dataset, tester un SVM ou des embeddings.
+
+- **Taille et couverture du dataset** : Le modèle est entraîné sur **120 avis clients en français** (40 par classe). Bien que les performances se soient nettement améliorées (F1-macro en validation croisée : **0.735**, accuracy sur le jeu de test : **0.77**, voir [`models/metriques.json`](models/metriques.json)), des expressions très spécifiques, ironiques ou éloignées du vocabulaire e-commerce peuvent encore être mal classées.
+- **Langue** : Le classifieur est conçu uniquement pour des avis en **français** ; les textes dans d'autres langues (ex. anglais) ne sont pas pris en charge.
+- **Pistes d'amélioration** : Continuer d'enrichir le jeu de données avec des avis réels, tester des modèles de type SVM (`LinearSVC`) ou des embeddings pré-entraînés (ex. CamemBERT / SentenceTransformers).
